@@ -1,0 +1,41 @@
+{
+  "name": "valibot-crypto-address",
+  "version": "1.0.0",
+  "description": "Multi-chain cryptocurrency wallet address and memo/tag validation schemas for Valibot",
+  "license": "MIT",
+  "author": "VeerSwap",
+  "homepage": "https://veerswap.com/guides/wrong-network",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/naonao7k7k-cloud/valibot-crypto-address.git"
+  },
+  "keywords": [
+    "valibot",
+    "crypto",
+    "blockchain",
+    "address-validation",
+    "memo",
+    "schema"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "multichain-memo-address-validator": "^1.0.0"
+  },
+  "peerDependencies": {
+    "valibot": ">=1.0.0"
+  }
+}
